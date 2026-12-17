@@ -1,0 +1,8 @@
+What to work on!
+
+0. Validate your code with https://validator.w3.org/
+
+
+1. Make the whole page look intersting and add interactive elements
+so users can engage leading to hopefully more people being brought
+
